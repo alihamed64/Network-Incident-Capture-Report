@@ -7,26 +7,27 @@ A SOC of a small university lab network (192.168.10.0/24) captured one hour of t
 
 **PCAP File Hash:** 513c954b1f3b5090805f9f4eb38bc9213ab9bc044d791895045f0396127d4191
 
-Three Incidents were found in the capture.
-
-Incident 1. ARP Spoofing 
+Three Incidents were found in the capture:
+<br>
+<br>
+## Incident 1. ARP Spoofing 
 * Frame 343-418
 * Filter: arp.src.hw_mac == 08:00:27:66:66:66
-
+<br>
 <img width="1919" height="1030" alt="Screenshot 2026-12-20 202626" src="https://github.com/user-attachments/assets/98cc480c-42fe-45bb-991e-ab0e3682b89c" />
-
-
-Incident 2. TCP-SYN scan 
+<br>
+<br>
+## Incident 2. TCP-SYN scan 
 * Frame 773–971
 * Filter: ip.addr == 192.168.10.66 && tcp
-
+<br>
 <img width="1919" height="1034" alt="Screenshot 2026-12-20 202707" src="https://github.com/user-attachments/assets/e1de0fd2-57da-4a45-89f9-ca6e85982c0b" />
-
-
-Incident 3. DNS Tunneling
+<br>
+<br>
+## Incident 3. DNS Tunneling
 * Frame 1170–1190
 * Filter: dns.qry.name contains "telemetry-cdn.net"
-
+<br>
 <img width="1919" height="1025" alt="Screenshot 2026-12-20 202755" src="https://github.com/user-attachments/assets/167badc2-b8ac-4491-971a-82573ecadfd5" />
-
-
+<br>
+<br>

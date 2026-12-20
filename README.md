@@ -1,6 +1,7 @@
 # Network-Incident-Capture-Report 
 A SOC of a small university lab network (192.168.10.0/24) captured one hour of traffic through a network TAP placed on the core switch. The following is an incident analysis and report of the findings.
 <br>
+<br>
 **Tool:** Wireshark <br> 
 **Default gateway:** 192.168.10.1 <br>
 **Internal DNS server:** 192.168.10.5 <br>

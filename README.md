@@ -9,6 +9,7 @@ A SOC of a small university lab network (192.168.10.0/24) captured one hour of t
 **PCAP File Hash:** 513c954b1f3b5090805f9f4eb38bc9213ab9bc044d791895045f0396127d4191
 <br>
 <br>
+<br>
 Three Incidents were found in the capture:
 <br>
 <br>
